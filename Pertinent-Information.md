@@ -1,5 +1,6 @@
 ## Existing Solutions to the given problem
 * Lego Arcade Game box
+* Cyclone LED Arcade game
 ## Table 1
 |Sl No| Components Electronics| Mechanical| Mechanism or working principle identified|Links|
 |-----|-----------------------|-----------|------------------------------------------|-----|
