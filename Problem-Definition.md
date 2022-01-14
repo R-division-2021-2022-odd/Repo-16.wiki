@@ -5,7 +5,7 @@ aaaaa
                                                      Table 1 Question and Answer
 |Sl. No|Question|Answer|Objectives/Functions/Constraints|
 |------|--------|------|--------------------------------|
-|1|Should the bot be portable/fixed?| |Objective|
+|1|Should the machine be portable/fixed?|portable |Objective|
 |2|What should be the weight of the machine?|1-5Kgs | Constraint|
 |3|What should be the maximum cost of the bot?| | Constraint|
 |4|What should be the size of the bot?| | Constraint|
@@ -19,7 +19,8 @@ aaaaa
 |12|What else entertainment you need the machine to perform|must play the background music and lights while playing the game|Function|
 |13|Do you need the gaming machine to keep any records|Yes, record of high score,player name and reward|Function|
 |14|What kind of power supply you want to provide it?|Electricity/Mains when available and battery when not available|Objective|
-|
+|15|Do you want to fix atime duration for a player?|Yes, 5 Min|Constraint|
+|16|
 
 
 
