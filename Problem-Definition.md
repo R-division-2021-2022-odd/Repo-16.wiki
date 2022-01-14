@@ -13,6 +13,8 @@ aaaaa
 |6|Should the machine be child friendly?| |Objective|
 |7|Should the machine be automatic/semiautomatic| |Objective|
 |8|Should the bot accept coins or notes or both| |Constraint|
+|9|How many hours should the machine run| |Function|
+|10|What specification else do you need|Should alert the player after the game is over|Function|
 
 
 
