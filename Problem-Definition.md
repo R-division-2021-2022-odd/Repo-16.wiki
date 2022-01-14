@@ -21,7 +21,7 @@ aaaaa
 |14|What kind of power supply you want to provide it?|Electricity/Mains when available and battery when not available|Objective|
 |15|Do you want to fix atime duration for a player?|Yes, 5 Min|Constraint|
 |16|What should be the size of the screen|24 inch|Constraint|
-|17|
+
 
 
 
