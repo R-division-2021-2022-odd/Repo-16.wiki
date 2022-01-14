@@ -6,7 +6,7 @@ aaaaa
 |Sl. No|Question|Answer|Objectives/Functions/Constraints|
 |------|--------|------|--------------------------------|
 |1|Should the bot be portable/fixed?| |Objective|
-|2|What should be the maximum weight of the bot?| | Constraint|
+|2|What should be the weight of the machine?|1-5Kgs | Constraint|
 |3|What should be the maximum cost of the bot?| | Constraint|
 |4|What should be the size of the bot?| | Constraint|
 |5|For what age groups the bot should be designed?| |Objective|
@@ -15,6 +15,12 @@ aaaaa
 |8|Should the bot accept coins or notes or both| |Constraint|
 |9|How many hours should the machine run| |Function|
 |10|What specification else do you need|Should alert the player after the game is over|Function|
+|11|How many machines do you need?|2-4|Constraint|
+|12|What else entertainment you need the machine to perform|must play the background music and lights while playing the game|Function|
+|13|Do you need the gaming machine to keep any records|Yes, record of high score,player name and reward|Function|
+|14|What kind of power supply you want to provide it?|Electricity/Mains when available and battery when not available|Objective|
+|
+
 
 
 
