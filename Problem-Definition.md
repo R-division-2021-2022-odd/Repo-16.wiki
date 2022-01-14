@@ -1,5 +1,5 @@
 # Need Statement
-aaaaa
+To design a gaming machine for a client who wants to install in a shopping mall to attract and entertain the customers. Also, the client is not interested particularly in claw machine.
 ***
 ## 1.1 Question and answer
                                                      Table 1 Question and Answer
