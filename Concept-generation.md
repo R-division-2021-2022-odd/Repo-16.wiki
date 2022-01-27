@@ -3,7 +3,7 @@
 * Run as per instruction 
 * Alert the player 
 * Storing high score data
-* Dosplay of instruction 
+* Display of instructions 
 # Morphological chart 
 |Sl.no|Function |mean 1|mean2|mean3|mean4|
 |-----|---------|-------|----|------|----|
