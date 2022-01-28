@@ -1,3 +1,14 @@
+# Assign Weights to Objectives
+
+|Sl NO| OBJECTIVES| WEIGHTS|
+|-----|-----------|--------|
+|1|Cost|5|
+|2|Installation|2|
+|3|Safety|9|
+|4|Ease Of Use|3|
+|5|Maintaienance|5|
+|6|Space|6|
+
 # PUGH CHART For Concept Design Selection 
 |SL.NO|OBJECTIVES|SCORES|CONCEPT DESIGN 1|CONCEPT DESIGN 2|CONCEPT DESIGN 3|CONCEPT DESIGN 4|CONCEPT DESIGN 5|
 |-----|----------|------|----------------|----------------|----------------|----------------|----------------|
