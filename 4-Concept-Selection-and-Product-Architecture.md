@@ -26,3 +26,40 @@
 ## Selected Design
 ![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/sam%20concept.jpeg)
 
+## Funtion Clustering
+
+
+## Subsystems List
+* Coin Collection Unit
+* Gameplay Unit
+* Indication Unit
+* Reward Unit
+# Interaction Details
+## Coin Collection Unit
+|Interaction|Gameplay Unit|Indication Unit|Reward Unit|
+|-----------|--------------------|-------------|---------------|
+|Spatial| No|Yes|No|
+|Data|Yes|Yes|Yes|
+|Material|Yes|No|No|
+
+## Gameplay Unit
+|Interaction|Coin Collection Unit|Indication Unit|Reward Unit|
+|-----------|--------------------|-------------|---------------|
+|Spatial| Yes|Yes|No|
+|Data|Yes|Yes|Yes|
+|Material|Yes|No|No|
+
+## Indication Unit
+|Interaction|Gameplay Unit|Coin Collection Unit|Reward Unit|
+|-----------|--------------------|-------------|---------------|
+|Spatial| No|Yes|Yes|
+|Data|Yes|No|Yes|
+|Material|Yes|Yes|Yes|
+
+## Reward Unit
+|Interaction|Gameplay Unit|Indication Unit|Coin Collection Unit|
+|-----------|--------------------|-------------|---------------|
+|Spatial| No|Yes|No|
+|Data|No|Yes|No|
+|Material|No|Yes|No|
+
