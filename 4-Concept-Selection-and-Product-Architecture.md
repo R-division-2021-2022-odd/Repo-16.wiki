@@ -27,6 +27,7 @@
 ![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/SAM%20Concept%20final%20labelled.jpeg)
 
 ## Funtion Clustering
+![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/Function%20Clustering.jpeg)
 
 
 ## Subsystems List
