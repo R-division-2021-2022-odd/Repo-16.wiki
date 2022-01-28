@@ -22,13 +22,7 @@
 |8||NEGATIVES|0|16|0|18|10|
 |9||TOTAL SCORE|0|-2|+13|-15|+4|
 
-## Design 1
-![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/IMG-20220128-WA0001.jpg)
-## Design 2
-![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/Rutuj%20concept.jpeg)
-## Design 3
+
+## Selected Design
 ![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/sam%20concept.jpeg)
-## Design 4
-![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/Sampath%20Concept.jpeg)
-## Design 5
-![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/KSP%20concept.jpeg)
+
