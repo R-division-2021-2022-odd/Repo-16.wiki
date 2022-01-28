@@ -37,7 +37,8 @@
  |02|Gameplay Unit|
 |03|Indication Unit|
  |04|Reward Unit|
-## Interaction Details
+### Interaction Details
+
 ## Coin Collection Unit
 |Interaction|Gameplay Unit|Indication Unit|Reward Unit|
 |-----------|--------------------|-------------|---------------|
