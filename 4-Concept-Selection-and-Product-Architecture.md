@@ -1,4 +1,4 @@
-# Assign Weights to Objectives
+## Assign Weights to Objectives
 
 |Sl NO| OBJECTIVES| WEIGHTS|
 |-----|-----------|--------|
@@ -9,7 +9,7 @@
 |5|Maintaienance|5|
 |6|Space|6|
 
-# PUGH CHART For Concept Design Selection 
+## PUGH CHART For Concept Design Selection 
 |SL.NO|OBJECTIVES|SCORES|CONCEPT DESIGN 1|CONCEPT DESIGN 2|CONCEPT DESIGN 3|CONCEPT DESIGN 4|CONCEPT DESIGN 5|
 |-----|----------|------|----------------|----------------|----------------|----------------|----------------|
 |1|Cost|5|Datum|-|+|-|-|
@@ -37,7 +37,7 @@
  |02|Gameplay Unit|
 |03|Indication Unit|
  |04|Reward Unit|
-# Interaction Details
+## Interaction Details
 ## Coin Collection Unit
 |Interaction|Gameplay Unit|Indication Unit|Reward Unit|
 |-----------|--------------------|-------------|---------------|
