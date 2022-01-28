@@ -30,10 +30,12 @@
 
 
 ## Subsystems List
-* Coin Collection Unit
-* Gameplay Unit
-* Indication Unit
-* Reward Unit
+|Sl.no|Subsystems|
+|------|----------|
+|01| Coin Collection Unit|
+ |02|Gameplay Unit|
+|03|Indication Unit|
+ |04|Reward Unit|
 # Interaction Details
 ## Coin Collection Unit
 |Interaction|Gameplay Unit|Indication Unit|Reward Unit|
