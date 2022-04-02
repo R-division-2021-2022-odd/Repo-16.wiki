@@ -24,7 +24,7 @@
 
 
 ## Selected Design
-![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/SAM%20Concept%20final%20labelled.jpeg)
+![](https://user-images.githubusercontent.com/97288019/161375334-402d3c4e-f352-4b20-8916-d50ed7c95f73.jpg)
 
 ## Funtion Clustering
 ![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/Function%20Clustering.jpeg)
