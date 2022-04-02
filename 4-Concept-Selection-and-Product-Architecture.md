@@ -27,43 +27,37 @@
 ![](https://user-images.githubusercontent.com/97288019/161375334-402d3c4e-f352-4b20-8916-d50ed7c95f73.jpg)
 
 ## Funtion Clustering
-![](https://github.com/R-division-2021-2022-odd/Repo-16/blob/main/Team%2016%20images/Function%20Clustering.jpeg)
+![ ](https://user-images.githubusercontent.com/97288019/161391817-56a1977d-7779-4ca4-921f-ce3f88d9133c.png)
 
 
 ## Subsystems List
 |Sl.no|Subsystems|
 |------|----------|
-|01| Coin Collection Unit|
+|01| Ball Collection unit|
  |02|Gameplay Unit|
 |03|Indication Unit|
- |04|Reward Unit|
+ 
 ### Interaction Details
 
-## Coin Collection Unit
-|Interaction|Gameplay Unit|Indication Unit|Reward Unit|
-|-----------|--------------------|-------------|---------------|
-|Spatial| No|Yes|No|
-|Data|Yes|Yes|Yes|
-|Material|Yes|No|No|
+## Ball Collection Unit
+|Interaction|Gameplay Unit|Indication Unit|
+|-----------|--------------------|-------------|
+|Spatial| No|Yes|
+|Data|Yes|Yes|
+|Material|Yes|No|
 
 ## Gameplay Unit
-|Interaction|Coin Collection Unit|Indication Unit|Reward Unit|
-|-----------|--------------------|-------------|---------------|
-|Spatial| Yes|Yes|No|
-|Data|Yes|Yes|Yes|
-|Material|Yes|No|No|
+|Interaction|Ball Collection Unit|Indication Unit|
+|-----------|--------------------|-------------|
+|Spatial| Yes|Yes|
+|Data|Yes|Yes|
+|Material|Yes|No|
 
 ## Indication Unit
-|Interaction|Gameplay Unit|Coin Collection Unit|Reward Unit|
-|-----------|--------------------|-------------|---------------|
-|Spatial| No|Yes|Yes|
+|Interaction|Gameplay Unit|Ball Collection Unit|
+|-----------|--------------------|-------------|
+|Spatial| No|Yes|
 |Data|Yes|No|Yes|
-|Material|Yes|Yes|Yes|
+|Material|Yes|Yes|
 
-## Reward Unit
-|Interaction|Gameplay Unit|Indication Unit|Coin Collection Unit|
-|-----------|--------------------|-------------|---------------|
-|Spatial| No|Yes|No|
-|Data|No|Yes|No|
-|Material|No|Yes|No|
 
